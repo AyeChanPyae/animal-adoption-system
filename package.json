@@ -1,0 +1,16 @@
+{
+  "name": "restaurant_review",
+  "version": "1.0.0",
+  "description": "my restaurant review demo",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2",
+    "multer": "^2.0.2",
+    "mysql2": "^3.11.5"
+  }
+}
